@@ -20,6 +20,10 @@ Python package and a local MCP server.
 >   calibration (`scripts/calibration.py`), the best of 100 pure-noise strategies, reported with that number
 >   understated as 1, got "No red flags found" in 67% of 200 runs.
 > - It reads your code with Python's `ast` module. It never imports or runs it.
+> - Leaks that depend on what the data means can't be seen in code. It reads Python only, and its cost model is
+>   linear in turnover.
+
+Also listed on [Glama](https://glama.ai/mcp/servers/nothingbutalpha/backtest-auditor).
 
 ## Install
 
